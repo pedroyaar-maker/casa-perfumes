@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Casa de Fragancias - Catálogo online de fragancias para mujer y hombre con atención por WhatsApp." />
+  <title>Casa de Fragancias</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a href="#inicio" class="brand" aria-label="Ir al inicio">
+        <div class="brand-mark">CF</div>
+        <div>
+          <p class="brand-title">Casa</p>
+          <p class="brand-subtitle">de Fragancias</p>
+        </div>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">☰</button>
+
+      <nav class="menu" id="menu">
+        <a href="#inicio">Inicio</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#mujer">Mujer</a>
+        <a href="#hombre">Hombre</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">Catálogo exclusivo</span>
+          <h1>Fragancias que dejan huella</h1>
+          <p>
+            Descubra una selección de fragancias para mujer y hombre con atención personalizada por WhatsApp.
+            Elegancia, presencia y estilo en cada esencia.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#mujer">Ver catálogo</a>
+            <a class="btn btn-outline" href="https://wa.me/573159030994?text=Hola%2C%20vi%20el%20cat%C3%A1logo%20de%20Casa%20de%20Fragancias%20y%20quiero%20m%C3%A1s%20informaci%C3%B3n." target="_blank" rel="noopener noreferrer">Escribir por WhatsApp</a>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <img src="assets/logo/logo-principal.jpeg" alt="Logo de Casa de Fragancias" />
+        </div>
+      </div>
+    </section>
+
+    <section class="benefits">
+      <div class="container benefits-grid">
+        <article class="benefit-card">
+          <h3>Atención personalizada</h3>
+          <p>Resuelva sus dudas y reciba orientación directa por WhatsApp.</p>
+        </article>
+        <article class="benefit-card">
+          <h3>Catálogo por secciones</h3>
+          <p>Encuentre fragancias para mujer y hombre en una experiencia clara y elegante.</p>
+        </article>
+        <article class="benefit-card">
+          <h3>Imagen premium</h3>
+          <p>Una web pensada para transmitir lujo, confianza y presencia de marca.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="about section" id="nosotros">
+      <div class="container section-head left">
+        <span class="section-kicker">Sobre la marca</span>
+        <h2>Casa de Fragancias</h2>
+        <p>
+          En Casa de Fragancias seleccionamos perfumes con estilo, presencia y personalidad para mujeres y hombres que desean destacar.
+          Nuestro catálogo está pensado para brindar una experiencia visual elegante y una atención cercana al momento de elegir.
+        </p>
+      </div>
+    </section>
+
+    <section class="catalog section" id="mujer">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Catálogo</span>
+          <h2>Fragancias para mujer</h2>
+          <p>Explore la colección femenina y consulte por WhatsApp la referencia que más le guste.</p>
+        </div>
+        <div class="products-grid" id="womenGrid"></div>
+      </div>
+    </section>
+
+    <section class="catalog section alt" id="hombre">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Catálogo</span>
+          <h2>Fragancias para hombre</h2>
+          <p>Conozca la colección masculina y solicite información inmediata por WhatsApp.</p>
+        </div>
+        <div class="products-grid" id="menGrid"></div>
+      </div>
+    </section>
+
+    <section class="cta section" id="contacto">
+      <div class="container cta-box">
+        <span class="section-kicker">Contacto</span>
+        <h2>¿Encontró una fragancia que le gustó?</h2>
+        <p>Escríbanos por WhatsApp y reciba atención personalizada.</p>
+        <a class="btn btn-primary" href="https://wa.me/573159030994?text=Hola%2C%20vi%20el%20cat%C3%A1logo%20de%20Casa%20de%20Fragancias%20y%20quiero%20m%C3%A1s%20informaci%C3%B3n." target="_blank" rel="noopener noreferrer">Hablar por WhatsApp</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <div>
+        <p class="footer-brand">Casa de Fragancias</p>
+        <p class="footer-text">Catálogo online de fragancias con atención directa por WhatsApp.</p>
+      </div>
+      <a class="footer-link" href="https://wa.me/573159030994?text=Hola%2C%20vi%20el%20cat%C3%A1logo%20de%20Casa%20de%20Fragancias%20y%20quiero%20m%C3%A1s%20informaci%C3%B3n." target="_blank" rel="noopener noreferrer">315 903 0994</a>
+    </div>
+  </footer>
+
+  <a class="floating-whatsapp" href="https://wa.me/573159030994?text=Hola%2C%20vi%20el%20cat%C3%A1logo%20de%20Casa%20de%20Fragancias%20y%20quiero%20m%C3%A1s%20informaci%C3%B3n." target="_blank" rel="noopener noreferrer" aria-label="Escribir por WhatsApp">
+    <span>WhatsApp</span>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
